@@ -1,0 +1,26 @@
+name: cocherajean
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  # Se ajusta la versión del SDK para usar la sintaxis estándar de rangos.
+  # Uso de ^3.0.0 o ^3.10.0 es más común. Usaré ^3.0.0 como base.
+  sdk: '>=3.0.0 <4.0.0' # Rango estable de Dart 3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Versión estable de Supabase (actualizada a una versión reciente)
+  supabase_flutter: ^2.10.3 
+  # Se añade 'intl' si no la tenías, ya que se usa para formato de fechas en la app.
+  intl: ^0.20.2 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Se recomienda usar un linter estándar y actual.
+  flutter_lints: ^3.0.0 # Versión estándar para Flutter 3+
+
+flutter:
+  uses-material-design: true
